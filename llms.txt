@@ -1,0 +1,31 @@
+# Nerve Zen Ultra Independent Guide
+
+> Independent, affiliate-funded reference site about Nerve Zen Ultra, a plant-based capsule supplement for nervous system wellness. Not the manufacturer or seller. Facts checked 7 December 2026.
+
+## Key facts
+- Format: capsules, 60 per bottle; serving: 1 capsule daily before bed; supply: 60 days per bottle.
+- No allergen information is published on the official website.
+- Sold exclusively online; BuyGoods is the merchant of record.
+- Refund window: 60 days; return authorization required; return shipping paid by buyer.
+- No clinical trial of the finished product was found.
+- The official page's meta description mentions 180 days, while the page text states a 60-day guarantee.
+- Label lines (per serving): Passion Flower; Marshmallow Root; Corydalis; Prickly Pear; California Poppy Seed
+- Prices per order page: 2 Bottles · 120 Days $79/bottle, total $158 (shipping fee), 6 Bottles · 360 Days $49/bottle, total $294 (Free US shipping included), 3 Bottles · 180 Days $69/bottle, total $207 (Free US shipping included)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://nervezenultra-org.vercel.app/): overview and product information
+- [Benefits](https://nervezenultra-org.vercel.app/#benefits)
+- [How It Works](https://nervezenultra-org.vercel.app/#how-it-works)
+- [Ingredients](https://nervezenultra-org.vercel.app/#ingredients)
+- [Comparison](https://nervezenultra-org.vercel.app/#comparison)
+- [Pricing](https://nervezenultra-org.vercel.app/#pricing)
+- [FAQ](https://nervezenultra-org.vercel.app/#faqs)
+- [Sources](https://nervezenultra-org.vercel.app/#sources): educational resources
+- [Privacy Policy](https://nervezenultra-org.vercel.app/privacy-policy/)
+- [Terms of Use](https://nervezenultra-org.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://nervezenultra-org.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://nervezenultra-org.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://nervezenultra-org.vercel.app/shipping-policy/)
+- [Refund Policy](https://nervezenultra-org.vercel.app/refund-policy/)
